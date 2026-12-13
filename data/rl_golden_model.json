@@ -1,0 +1,30 @@
+{
+  "label": "Golden Backup",
+  "model_file": "rl_golden_model.json",
+  "engine": "scikit-learn Ridge + doubled 30d yt-dlp",
+  "created_utc": "13/12/26 16:58:58 UTC",
+  "updated_utc": "Never",
+  "avg_views": 0.0,
+  "combined_x_score": 0.0,
+  "r2_fit": 0.0,
+  "samples_used": 0,
+  "web_samples_fetched": 0,
+  "best_pattern": "Meaning of {ref} | Surah {name}",
+  "avoid_pattern": "Surah {name} {ref}",
+  "feature_weights": {
+    "word_count": 0.0,
+    "char_len": 0.0,
+    "has_verse_ref": 0.0,
+    "has_question": 0.0,
+    "has_meaning_kw": 0.0,
+    "has_peace_kw": 0.0,
+    "has_pipe_sep": 0.0,
+    "has_hashtag": 0.0,
+    "is_short": 0.0,
+    "tag_count": 0.0,
+    "desc_len_norm": 0.0,
+    "duration_sec_norm": 0.0
+  },
+  "window_label": "Target 96: 50%+ this week / 25%+ last week / rest 30d (no live)",
+  "active_cycle": "Applied Fri -> Thu"
+}

@@ -1,0 +1,51 @@
+# ==============================================================================
+# ISLAMIFY STUDIO — CLOUD CONTROL & LIVE STATUS
+# UPLOAD_TO_YOUTUBE=true/false controls live uploads vs local outputs/ only.
+# DYNAMIC_BUFFER=true auto-scales daily uploads (3 to 6/day) based on your
+# YouTube scheduled queue so you always build & maintain a 7-day buffer.
+# ==============================================================================
+
+[SETTINGS]
+CHANNEL_NAME=Islamify Lab Demo
+CHANNEL_HANDLE=@islamify-lab
+CHANNEL_HASHTAG=#islamify-lab
+RECITER_ORDER=ar.mahermuaiqly,ar.shaatree,ar.ahmedajamy,ar.hanirifai,ar.hudhaify,ar.minshawi
+
+UPLOAD_TO_YOUTUBE=false
+DYNAMIC_BUFFER=false
+DEBUG_MODE=false
+TARGET_BUFFER_DAYS=7
+STEADY_UPLOADS_PER_DAY=3
+CATCHUP_UPLOADS_PER_DAY=5
+MAX_UPLOADS_PER_DAY=6
+UPLOADS_PER_DAY=1
+
+UPLOAD_MODE=schedule
+GAP_MINUTES=180
+TARGET_DURATION_SEC=15
+SCHEDULE_AHEAD_DAYS=7
+TODAY_DATE_UTC=2026-12-13
+UPLOADED_TODAY=0
+SERIES_INDEX=0
+SERIES_NEXT_AYAH=3
+SERIES_RECITER=ar.mahermuaiqly
+SLOT_INDEX_TODAY=0
+
+[LIVE_STATUS]
+LAST_RUN_UTC=13/12/26 16:59:18 UTC
+LAST_RESULT=Completed 1/1 this run [FORCED] (0/1 today, target +7d buffer)
+LAST_UPLOADED_VIDEO=[LOCAL] islamify_lab_short_s103_a2.mp4 | Surah Al-Asr Day 2/3 | 103:2 #Shorts #islamify-lab #islamify-ai
+LAST_PUBLISH_STATUS=LOCAL ONLY (islamify_lab_short_s103_a2.mp4)
+REMAINING_TODAY=1
+BUFFER_STATUS=0 scheduled ahead (0.0d / 7d target) -> catch-up 5/day
+SERIES_PROGRESS=Surah 103 (Al-Asr) Ayah 3/3 [Catalog: 114 Surahs] | Reciter: ar.mahermuaiqly
+SPRITES_TOTAL=59
+RENDERS_HISTORY_COUNT=1
+NICHE_30D_ROWS=0
+AI_TOPICS_COUNT=0
+DB_IDEAS_COUNT=0
+X_AI_SCORE=0.0
+X_AI_R2=0.0
+STORAGE_USED_MB=8.99 / 1024.0 MB (0.9%)
+STORAGE_FREE_MB=1015.01 MB
+DAILY_NOTE=
