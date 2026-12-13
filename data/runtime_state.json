@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "last_updated_utc": "2026-12-13 17:03 UTC",
+  "last_upload": {
+    "timing_ist": "PUBLISHING NOW at 10:33 PM IST (Sunday, 13 Dec 2026) \u2014 \"Daily Sunnah: Trusting Allah's timing #Shorts #islamify-lab\" | /home/runner/work/islamify-lab-demo/islamify-lab-demo/engine/outputs/islamify_lab_short_s93_a1.mp4",
+    "title": "Daily Sunnah: Trusting Allah's timing #Shorts #islamify-lab",
+    "publish_at_raw": "",
+    "url": "/home/runner/work/islamify-lab-demo/islamify-lab-demo/engine/outputs/islamify_lab_short_s93_a1.mp4",
+    "updated_utc": "2026-12-13 17:03 UTC"
+  },
+  "sections": {
+    "upload": {
+      "status": "OK",
+      "summary": "PUBLISHING NOW at 10:33 PM IST (Sunday, 13 Dec 2026) \u2014 \"Daily Sunnah: Trusting Allah's timing #Shorts #islamify-lab\" | /home/runner/work/islamify-lab-demo/islamify-lab-demo/engine/outputs/islamify_lab_short_s93_a1.mp4 (Islamify Lab Demo (@islamify-lab) completed cycle)",
+      "note": "",
+      "updated_utc": "2026-12-13 17:03 UTC"
+    }
+  },
+  "buffer": {
+    "ideas_total": 10,
+    "prompts_total": 13,
+    "prompts_unused": 13,
+    "next_queued": [
+      "desert_dawn",
+      "night_stars",
+      "lantern_bokeh",
+      "gentle_rain_window",
+      "golden_hour_dunes",
+      "golden_hour_waves"
+    ]
+  },
+  "quotas": {
+    "summary_line": "YouTube API=0.0% (4/10000) | GitHub Actions=0.0% (0.0/2000) | Kaggle GPU=1.0% (17.9/1800) | Discord=0.0% (0/500) | Gemini API=0.0% (0/20)",
+    "emergency": false,
+    "alert_line": "OK (all under 75% soft cap)"
+  },
+  "quotas_state": {
+    "yt_date": "2026-12-13",
+    "yt_units_used": 4,
+    "gh_month": "2026-12",
+    "gh_minutes_used": 0.0,
+    "discord_date": "2026-12-13",
+    "discord_requests_used": 0,
+    "gemini_date": "2026-12-13",
+    "gemini_requests_used": 0,
+    "last_updated_utc": "2026-12-13T17:03:26.921532+00:00"
+  }
+}
