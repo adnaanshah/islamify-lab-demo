@@ -1,14 +1,14 @@
-name: Islamify Lab Demo Publisher
+name: Islamify Lab Demo Run
 
 on:
   workflow_dispatch:
     inputs:
       count:
-        description: "Override UPLOADS_PER_DAY (-1 = auto)"
+        description: "Number of videos to render (1 recommended for demo)"
         required: false
         default: "1"
       force_run:
-        description: "Bypass daily limit and force 1 upload"
+        description: "Force 1 render now"
         required: false
         type: boolean
         default: true
@@ -18,7 +18,7 @@ jobs:
     name: Islamify Lab Demo Cloud Publisher
     permissions:
       contents: write
-    uses: adnaanzshah/Islamify/.github/workflows/islamify_engine.yml@v2-lab
+    uses: adnaanshah/islamify-lab-demo/.github/workflows/islamify_engine.yml@v2-lab
     with:
       count: ${{ github.event_name == 'workflow_dispatch' && fromJSON(github.event.inputs.count || '1') || 1 }}
       force_run: ${{ github.event_name == 'workflow_dispatch' && fromJSON(github.event.inputs.force_run || 'true') || false }}
