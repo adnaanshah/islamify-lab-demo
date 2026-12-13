@@ -1,0 +1,28 @@
+name: Islamify Lab Demo Run
+
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of videos to render (1 recommended for demo)"
+        required: false
+        default: "1"
+      force_run:
+        description: "Force 1 render now"
+        required: false
+        type: boolean
+        default: true
+
+jobs:
+  publish-channel:
+    name: Islamify Lab Demo Cloud Publisher
+    permissions:
+      contents: write
+    uses: adnaanshah/islamify-lab-demo/.github/workflows/islamify_engine.yml@v2-lab
+    with:
+      count: ${{ github.event_name == 'workflow_dispatch' && fromJSON(github.event.inputs.count || '1') || 1 }}
+      force_run: ${{ github.event_name == 'workflow_dispatch' && fromJSON(github.event.inputs.force_run || 'true') || false }}
+    secrets:
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+      YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
