@@ -1,0 +1,47 @@
+# ==============================================================================
+# ISLAMIFY STUDIO — CLOUD CONTROL & LIVE STATUS
+# ==============================================================================
+
+[SETTINGS]
+CHANNEL_NAME=Islamify Lab
+CHANNEL_HANDLE=@islamify-lab
+CHANNEL_HASHTAG=#islamify-lab
+VIDEO_MODE=hybrid
+RECITER_ORDER=ar.mahermuaiqly,ar.shaatree,ar.ahmedajamy,ar.hanirifai,ar.hudhaify,ar.minshawi
+UPLOAD_TO_YOUTUBE=true
+DYNAMIC_BUFFER=true
+DEBUG_MODE=false
+TARGET_BUFFER_DAYS=7
+STEADY_UPLOADS_PER_DAY=3
+CATCHUP_UPLOADS_PER_DAY=5
+MAX_UPLOADS_PER_DAY=6
+UPLOADS_PER_DAY=3
+UPLOAD_MODE=schedule
+GAP_MINUTES=180
+TARGET_DURATION_SEC=15
+SCHEDULE_AHEAD_DAYS=7
+TODAY_DATE_UTC=2026-12-13
+UPLOADED_TODAY=11
+SERIES_INDEX=1
+SERIES_NEXT_AYAH=1
+SERIES_RECITER=ar.shaatree
+SLOT_INDEX_TODAY=11
+
+[LIVE_STATUS]
+LAST_RUN_UTC=13/12/26 16:25:58 UTC
+LAST_RESULT=Simulated upload 1/1 -> youtube/outputs/islamify_lab_short_s97_a5.mp4
+LAST_UPLOADED_VIDEO=Meaning of 97:5 | Surah Al-Qadr #Shorts #islamify-lab
+LAST_PUBLISH_STATUS=LOCAL YT QUEUE (14/12 10:00 AM IST) -> youtube/outputs/islamify_lab_short_s97_a5.mp4
+REMAINING_TODAY=0
+BUFFER_STATUS=[LOCAL SIM] 1 in youtube/outputs (0.3d / 7d) -> 5/day
+SERIES_PROGRESS=Surah 108 (Al-Kawthar) Ayah 1/3 [Catalog: 114 Surahs] | Reciter: ar.shaatree
+SPRITES_TOTAL=41
+RENDERS_HISTORY_COUNT=17
+NICHE_30D_ROWS=0
+AI_TOPICS_COUNT=0
+DB_IDEAS_COUNT=17
+X_AI_SCORE=0.0
+X_AI_R2=0.0
+STORAGE_USED_MB=21.32 / 1024.0 MB (2.1%)
+STORAGE_FREE_MB=1002.68 MB
+DAILY_NOTE=

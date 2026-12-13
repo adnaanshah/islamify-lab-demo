@@ -1,0 +1,90 @@
+[
+  {
+    "name": "desert_dawn",
+    "prompt": "Serene golden hour sunrise over calm smooth desert sand dunes, slow gentle wind drift, vertical 9:16, peaceful minimal, no text, no people",
+    "source": "seed",
+    "used": false
+  },
+  {
+    "name": "night_stars",
+    "prompt": "Calm deep midnight blue starry night sky over dark dunes, subtle twinkling stars, slow drift, vertical 9:16, serene minimal, no text, no people",
+    "source": "seed",
+    "used": false
+  },
+  {
+    "name": "lantern_bokeh",
+    "prompt": "Warm glowing golden brass lantern bokeh softly floating in a dark serene room, slow motion, vertical 9:16, no text, no people",
+    "source": "seed",
+    "used": false
+  },
+  {
+    "name": "gentle_rain_window",
+    "prompt": "Cinematic slow motion vertical 9:16 view of soft raindrops gently sliding down a clean glass window, blurred warm bokeh lights of a distant city at dusk, peaceful and serene atmosphere, photorealistic, no people, no text.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T09:56:13.131253+00:00"
+  },
+  {
+    "name": "golden_hour_dunes",
+    "prompt": "Cinematic slow motion vertical 9:16 drone shot of serene desert sand dunes rippling softly in the warm, golden light of sunrise, dust motes floating in the peaceful air, hyper-realistic, no people, no text.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T09:56:13.131253+00:00"
+  },
+  {
+    "name": "golden_hour_waves",
+    "prompt": "Cinematic vertical 9:16 slow motion shot of gentle turquoise ocean waves softly rolling onto pristine white sand, warm golden hour sun reflections on the water surface, serene atmosphere, highly detailed, no people, no text.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:00:49.551767+00:00"
+  },
+  {
+    "name": "ocean_waves_sunset",
+    "prompt": "Cinematic vertical 9:16 slow motion of calm turquoise ocean waves softly washing onto a pristine golden sand beach, serene golden hour sunset reflecting on the water, tranquil atmosphere, no people, 4k",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:04:18.379300+00:00"
+  },
+  {
+    "name": "misty_pine_forest",
+    "prompt": "Cinematic vertical 9:16 slow motion shot of tall pine trees emerging through soft morning mist, gentle sunlight filtering through the canopy, peaceful atmospheric nature, extremely serene, no people, no text, photorealistic.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:11:18.831851+00:00"
+  },
+  {
+    "name": "courtyard_water_ripples",
+    "prompt": "Cinematic vertical 9:16 slow motion shot of crystal clear water gently rippling in a traditional stone fountain, soft ambient daylight reflecting on wet marble surfaces, tranquil and meditative, no people, no text, photorealistic.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:11:18.831851+00:00"
+  },
+  {
+    "name": "ancient_mosque_arches",
+    "prompt": "Cinematic vertical 9:16 slow motion of sunlight filtering through magnificent geometric stone arches in an ancient courtyard, serene dust motes floating gently in the calm air, hyper-realistic, peaceful atmosphere, no people, no faces, no text.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:17:17.658303+00:00"
+  },
+  {
+    "name": "misty_olive_grove",
+    "prompt": "Cinematic vertical 9:16 slow motion of a tranquil, ancient olive grove bathed in soft morning mist, gentle sunlight piercing through gnarled branches, dew-kissed leaves, serene and meditative ambiance, no people, no faces, no text.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T10:17:17.658303+00:00"
+  },
+  {
+    "name": "flowing_mountain_creek",
+    "prompt": "Cinematic vertical 9:16 slow motion shot of a crystal clear stream flowing gently over smooth river stones, lush green moss lining the banks, soft morning mist filtering through distant pine trees, extremely peaceful, photorealistic, no people, no text, ambient nature lighting.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T11:44:35.820650+00:00"
+  },
+  {
+    "name": "candlelight_stone_alcove",
+    "prompt": "Cinematic vertical 9:16 slow motion shot of a single warm flickering candle resting inside a rustic carved stone alcove, soft golden shadows dancing gently on ancient textured masonry, serene and meditative atmosphere, no people, no text, macro aesthetic.",
+    "source": "gemini",
+    "used": false,
+    "created_utc": "2026-12-13T11:44:35.820650+00:00"
+  }
+]

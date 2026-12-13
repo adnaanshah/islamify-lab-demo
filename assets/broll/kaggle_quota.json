@@ -1,0 +1,7 @@
+{
+  "week_start_utc": "2026-12-12T00:00:00+00:00",
+  "gpu_minutes_used": 17.95,
+  "gpu_minutes_limit": 1800.0,
+  "clips_generated_week": 3,
+  "last_run_utc": "2026-12-13T09:43:30.809619+00:00"
+}

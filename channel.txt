@@ -1,0 +1,8 @@
+CHANNEL_NAME=Islamify Lab
+CHANNEL_HANDLE=@islamify-lab
+CHANNEL_HASHTAG=#islamify-lab
+VIDEO_MODE=hybrid
+RECITER_ORDER=ar.mahermuaiqly,ar.shaatree,ar.ahmedajamy,ar.hanirifai,ar.hudhaify,ar.minshawi
+TARGET_BUFFER_DAYS=7
+STEADY_UPLOADS_PER_DAY=3
+CATCHUP_UPLOADS_PER_DAY=5

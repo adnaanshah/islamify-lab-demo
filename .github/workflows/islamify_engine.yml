@@ -1,0 +1,117 @@
+name: Islamify Reusable Engine
+
+on:
+  workflow_call:
+    inputs:
+      count:
+        description: "Override UPLOADS_PER_DAY (-1 = auto)"
+        required: false
+        type: number
+        default: -1
+      force_run:
+        description: "Bypass daily limit and force 1 upload"
+        required: false
+        type: boolean
+        default: false
+    secrets:
+      DISCORD_WEBHOOK_URL:
+        required: false
+      YT_CLIENT_SECRET_JSON:
+        required: true
+      YT_TOKEN_JSON:
+        required: true
+      GEMINI_API_KEY:
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Satellite Repository
+        uses: actions/checkout@v4
+        with:
+          path: satellite
+
+      - name: Checkout Master Islamify Engine
+        uses: actions/checkout@v4
+        with:
+          repository: adnaanzshah/Islamify
+          ref: main
+          path: engine
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install System & Python Dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r engine/requirements.txt
+
+      - name: Sync Satellite Config, DB & RL Models into Engine
+        run: |
+          mkdir -p engine/data
+          for f in channel.txt studio_config.txt; do
+            if [ -f "satellite/$f" ]; then cp "satellite/$f" "engine/$f"; fi
+          done
+          for rf in studio.db rl_weekly_model.json rl_golden_model.json rl_checkpoint.json x_ai_model.joblib video_ideas.json; do
+            if [ -f "satellite/data/$rf" ]; then cp "satellite/data/$rf" "engine/data/$rf"; fi
+          done
+
+      - name: Run Cloud Publisher
+        id: publisher
+        continue-on-error: true
+        working-directory: engine
+        env:
+          GITHUB_ACTIONS: "true"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python cloud_runner.py \
+            --count "${{ inputs.count }}" \
+            ${{ inputs.force_run && '--force' || '' }}
+
+      - name: Persist Updated Config, DB & RL Models back to Satellite
+        if: always()
+        run: |
+          mkdir -p satellite/data
+          if [ -f "engine/studio_config.txt" ]; then cp "engine/studio_config.txt" "satellite/studio_config.txt"; fi
+          for rf in studio.db rl_weekly_model.json rl_golden_model.json rl_checkpoint.json x_ai_model.joblib video_ideas.json last_upload.json; do
+            if [ -f "engine/data/$rf" ]; then cp "engine/data/$rf" "satellite/data/$rf"; fi
+          done
+          cd satellite
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add studio_config.txt data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update studio_config, db, and RL models [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}" || true
+            git push
+          fi
+
+      - name: Send Unified Discord Status
+        if: always()
+        working-directory: engine
+        env:
+          GITHUB_ACTIONS: "true"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          STATUS="${{ steps.publisher.outcome == 'success' && 'OK' || 'ISSUE' }}"
+          SUMMARY="Workflow ${{ steps.publisher.outcome }} (run ${{ github.run_id }})"
+          UPLOAD_ARG=""
+          if [ -f "data/last_upload.json" ]; then
+            UPLOAD_ARG="--upload-json data/last_upload.json"
+          fi
+          python -m core.discord_reporter \
+            --section upload \
+            --status "$STATUS" \
+            --summary "$SUMMARY" \
+            --trigger "${{ github.repository }}" \
+            $UPLOAD_ARG \
+            --send

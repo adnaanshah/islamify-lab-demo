@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "last_updated_utc": "2026-12-13 16:25 UTC",
+  "last_upload": {
+    "timing_ist": "SCHEDULED for Monday, 14 Dec 2026 at 10:00 AM IST \u2014 \"Meaning of 97:5 | Surah Al-Qadr #Shorts #islamify-lab\" | C:\\SandBox\\Projects\\IslamifyLab\\youtube\\outputs\\islamify_lab_short_s97_a5.mp4",
+    "title": "Meaning of 97:5 | Surah Al-Qadr #Shorts #islamify-lab",
+    "publish_at_raw": "2026-12-14T10:00:00+05:30",
+    "url": "C:\\SandBox\\Projects\\IslamifyLab\\youtube\\outputs\\islamify_lab_short_s97_a5.mp4",
+    "updated_utc": "2026-12-13 16:25 UTC"
+  },
+  "sections": {
+    "upload": {
+      "status": "OK",
+      "summary": "SCHEDULED for Monday, 14 Dec 2026 at 10:00 AM IST \u2014 \"Meaning of 97:5 | Surah Al-Qadr #Shorts #islamify-lab\" | C:\\SandBox\\Projects\\IslamifyLab\\youtube\\outputs\\islamify_lab_short_s97_a5.mp4 (Local workflow simulation completed cleanly)",
+      "note": "",
+      "updated_utc": "2026-12-13 16:25 UTC"
+    }
+  },
+  "buffer": {
+    "ideas_total": 8,
+    "prompts_total": 13,
+    "prompts_unused": 13,
+    "next_queued": [
+      "desert_dawn",
+      "night_stars",
+      "lantern_bokeh",
+      "gentle_rain_window",
+      "golden_hour_dunes",
+      "golden_hour_waves"
+    ]
+  },
+  "quotas": {
+    "summary_line": "YouTube API=0.0% (0/10000) | GitHub Actions=0.0% (0.0/2000) | Kaggle GPU=1.0% (17.9/1800) | Discord=0.0% (0/500) | Gemini API=0.0% (0/20)",
+    "emergency": false,
+    "alert_line": "OK (all under 75% soft cap)"
+  }
+}
